@@ -1,0 +1,15 @@
+{
+  "motorTownApiUrl": "http://127.0.0.1:7777",
+  "motorTownApiPassword": "your_api_password_here",
+
+  "discordStatusWebhookUrl": "https://discord.com/api/webhooks/STATUS_WEBHOOK_ID/STATUS_WEBHOOK_TOKEN",
+  "discordEventsWebhookUrl": "https://discord.com/api/webhooks/EVENTS_WEBHOOK_ID/EVENTS_WEBHOOK_TOKEN",
+
+  "_comment": "If you only want one channel, remove the two lines above and uncomment this instead:",
+  "_discordWebhookUrl": "https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN",
+
+  "serverName": "My Motor Town Server",
+  "pollIntervalSeconds": 120,
+  "notifyPlayerJoinLeave": true,
+  "maxPlayersShownInList": 20
+}

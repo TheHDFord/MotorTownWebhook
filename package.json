@@ -1,0 +1,13 @@
+{
+  "name": "motortown-discord-webhook",
+  "version": "1.0.0",
+  "description": "Discord webhook notifier for Motor Town dedicated servers",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
